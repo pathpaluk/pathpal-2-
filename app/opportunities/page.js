@@ -1,0 +1,2 @@
+import Header from '../../components/Header';import Footer from '../../components/Footer';import OpportunityExplorer from '../../components/OpportunityExplorer';
+export default function Page(){return <><Header/><main><section className="pageHero"><span className="kicker">ALL OPPORTUNITIES</span><h1>Find your next move.</h1><p>Search opportunities across every career area and route after 16.</p></section><section className="section pageSection"><OpportunityExplorer/></section></main><Footer/></>}
